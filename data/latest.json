@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-02T05:26:08.154Z",
-  "dataGeneratedAt": "2026-12-02T01:28:38.746Z",
+  "publishedAt": "2026-12-02T06:26:32.792Z",
+  "dataGeneratedAt": "2026-12-02T06:25:39.484Z",
   "range": {
     "from": "2025-11-28",
     "to": "2026-12-02"
@@ -22,7 +22,7 @@
       "platform": "onlyfans",
       "username": "bamby_eyes_vip",
       "dataFrom": "2026-05-01",
-      "dataThrough": "2026-12-01",
+      "dataThrough": "2026-12-02",
       "stale": true,
       "series": [
         {
@@ -3465,7 +3465,7 @@
         },
         {
           "date": "2026-12-01",
-          "arrivals": 5,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
@@ -3479,9 +3479,21 @@
             {
               "label": "X Safe | Kate | 2026-10-15",
               "value": 1
+            },
+            {
+              "label": "twitter 21.09.25",
+              "value": 1
             }
           ],
           "earnings": 59.82,
+          "unansweredMessages": null
+        },
+        {
+          "date": "2026-12-02",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
@@ -5648,16 +5660,16 @@
             }
           ],
           "earnings": 28,
-          "unansweredMessages": 6
+          "unansweredMessages": 11
         },
         {
           "date": "2026-12-02",
-          "arrivals": 1,
+          "arrivals": 8,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 1
+              "value": 8
             }
           ],
           "earnings": 0,
@@ -9443,7 +9455,7 @@
             }
           ],
           "earnings": 4,
-          "unansweredMessages": 2
+          "unansweredMessages": 0
         },
         {
           "date": "2026-12-02",
@@ -9467,7 +9479,7 @@
       "platform": "onlyfans",
       "username": "asyabunny",
       "dataFrom": "2026-05-01",
-      "dataThrough": "2026-12-01",
+      "dataThrough": "2026-12-02",
       "stale": true,
       "series": [
         {
@@ -12274,9 +12286,13 @@
         },
         {
           "date": "2026-12-01",
-          "arrivals": 4,
+          "arrivals": 5,
           "paidSubscriptions": 0,
           "arrivalSources": [
+            {
+              "label": "jj twitter",
+              "value": 2
+            },
             {
               "label": "PornPics",
               "value": 1
@@ -12288,12 +12304,16 @@
             {
               "label": "Artem - fikfap.com/user/asyabunny",
               "value": 1
-            },
-            {
-              "label": "jj twitter",
-              "value": 1
             }
           ],
+          "earnings": 0,
+          "unansweredMessages": null
+        },
+        {
+          "date": "2026-12-02",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -14232,9 +14252,14 @@
         },
         {
           "date": "2026-12-02",
-          "arrivals": 0,
+          "arrivals": 2,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 2
+            }
+          ],
           "earnings": 0,
           "unansweredMessages": null
         }
