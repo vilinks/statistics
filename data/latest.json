@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-03T12:33:51.615Z",
-  "dataGeneratedAt": "2026-12-03T08:25:50.092Z",
+  "publishedAt": "2026-12-03T13:34:10.822Z",
+  "dataGeneratedAt": "2026-12-03T13:31:32.230Z",
   "range": {
     "from": "2025-11-29",
     "to": "2026-12-03"
@@ -3515,15 +3515,19 @@
         },
         {
           "date": "2026-12-03",
-          "arrivals": 1,
+          "arrivals": 4,
           "paidSubscriptions": 0,
           "arrivalSources": [
+            {
+              "label": "Реддит Sined 1",
+              "value": 3
+            },
             {
               "label": "Waptap | Kate | legacy 21 | 2026-10-15",
               "value": 1
             }
           ],
-          "earnings": 0,
+          "earnings": 25.59,
           "unansweredMessages": null
         }
       ]
@@ -5711,12 +5715,16 @@
         },
         {
           "date": "2026-12-03",
-          "arrivals": 8,
+          "arrivals": 16,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 8
+              "value": 15
+            },
+            {
+              "label": "Fansly Search",
+              "value": 1
             }
           ],
           "earnings": 100,
@@ -7811,23 +7819,23 @@
             }
           ],
           "earnings": 44.56,
-          "unansweredMessages": 7
+          "unansweredMessages": 2
         },
         {
           "date": "2026-12-03",
-          "arrivals": 3,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 2
+              "value": 5
             },
             {
               "label": "Fansly Search",
               "value": 1
             }
           ],
-          "earnings": 0,
+          "earnings": 12.16,
           "unansweredMessages": null
         }
       ]
