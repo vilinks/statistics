@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-04T05:43:19.625Z",
-  "dataGeneratedAt": "2026-12-04T04:24:41.746Z",
+  "publishedAt": "2026-12-04T06:43:47.415Z",
+  "dataGeneratedAt": "2026-12-04T06:42:06.304Z",
   "range": {
     "from": "2025-11-30",
     "to": "2026-12-04"
@@ -22,7 +22,7 @@
       "platform": "onlyfans",
       "username": "bamby_eyes_vip",
       "dataFrom": "2026-05-01",
-      "dataThrough": "2026-12-03",
+      "dataThrough": "2026-12-04",
       "stale": true,
       "series": [
         {
@@ -3531,7 +3531,15 @@
               "value": 1
             }
           ],
-          "earnings": 41.59,
+          "earnings": 51.99,
+          "unansweredMessages": null
+        },
+        {
+          "date": "2026-12-04",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
@@ -5732,19 +5740,19 @@
             }
           ],
           "earnings": 104.8,
-          "unansweredMessages": 0
+          "unansweredMessages": 2
         },
         {
           "date": "2026-12-04",
-          "arrivals": 1,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 1
+              "value": 6
             }
           ],
-          "earnings": 0,
+          "earnings": 19.2,
           "unansweredMessages": null
         }
       ]
@@ -7853,13 +7861,17 @@
             }
           ],
           "earnings": 41.76,
-          "unansweredMessages": 1
+          "unansweredMessages": 0
         },
         {
           "date": "2026-12-04",
-          "arrivals": 1,
+          "arrivals": 3,
           "paidSubscriptions": 0,
           "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 2
+            },
             {
               "label": "Fansly Search",
               "value": 1
@@ -7877,7 +7889,7 @@
       "platform": "fansly",
       "username": "asyabunny",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-03",
+      "dataThrough": "2026-12-04",
       "stale": true,
       "series": [
         {
@@ -9584,7 +9596,7 @@
         {
           "date": "2026-12-03",
           "arrivals": 4,
-          "paidSubscriptions": 0,
+          "paidSubscriptions": 1,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
@@ -9592,6 +9604,19 @@
             }
           ],
           "earnings": 16,
+          "unansweredMessages": 0
+        },
+        {
+          "date": "2026-12-04",
+          "arrivals": 4,
+          "paidSubscriptions": 0,
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 4
+            }
+          ],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
