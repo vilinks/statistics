@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-05T12:53:21.169Z",
-  "dataGeneratedAt": "2026-12-05T12:00:48.181Z",
+  "publishedAt": "2026-12-05T13:53:25.937Z",
+  "dataGeneratedAt": "2026-12-05T13:51:58.578Z",
   "range": {
     "from": "2025-12-01",
     "to": "2026-12-05"
@@ -3565,9 +3565,14 @@
         },
         {
           "date": "2026-12-05",
-          "arrivals": 0,
+          "arrivals": 1,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Реддит Sined 1",
+              "value": 1
+            }
+          ],
           "earnings": 4,
           "unansweredMessages": null
         }
@@ -5790,16 +5795,16 @@
             }
           ],
           "earnings": 19.2,
-          "unansweredMessages": 0
+          "unansweredMessages": 2
         },
         {
           "date": "2026-12-05",
-          "arrivals": 7,
+          "arrivals": 12,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 7
+              "value": 12
             }
           ],
           "earnings": 0,
