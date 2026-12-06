@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-06T16:00:30.921Z",
-  "dataGeneratedAt": "2026-12-06T11:57:43.283Z",
+  "publishedAt": "2026-12-06T17:00:41.313Z",
+  "dataGeneratedAt": "2026-12-06T17:00:00.341Z",
   "range": {
     "from": "2025-12-02",
     "to": "2026-12-06"
@@ -3598,7 +3598,7 @@
               "value": 1
             }
           ],
-          "earnings": 98.4,
+          "earnings": 191.02,
           "unansweredMessages": null
         }
       ]
@@ -5833,19 +5833,19 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 0
+          "unansweredMessages": 1
         },
         {
           "date": "2026-12-06",
-          "arrivals": 13,
+          "arrivals": 17,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 13
+              "value": 17
             }
           ],
-          "earnings": 28.8,
+          "earnings": 60.8,
           "unansweredMessages": null
         }
       ]
@@ -7984,16 +7984,20 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 0
+          "unansweredMessages": 3
         },
         {
           "date": "2026-12-06",
-          "arrivals": 4,
+          "arrivals": 11,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 4
+              "value": 10
+            },
+            {
+              "label": "Fansly Search",
+              "value": 1
             }
           ],
           "earnings": 0,
@@ -9765,7 +9769,7 @@
               "value": 1
             }
           ],
-          "earnings": 5.6,
+          "earnings": 69.6,
           "unansweredMessages": null
         }
       ]
