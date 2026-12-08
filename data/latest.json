@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-08T00:06:35.867Z",
-  "dataGeneratedAt": "2026-12-08T00:05:06.422Z",
+  "publishedAt": "2026-12-08T01:07:32.169Z",
+  "dataGeneratedAt": "2026-12-08T00:31:09.080Z",
   "range": {
     "from": "2025-12-04",
     "to": "2026-12-08"
@@ -3643,7 +3643,7 @@
       "platform": "fansly",
       "username": "CutieBambyEyes",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-07",
+      "dataThrough": "2026-12-08",
       "stale": true,
       "series": [
         {
@@ -5887,12 +5887,12 @@
         },
         {
           "date": "2026-12-07",
-          "arrivals": 18,
+          "arrivals": 21,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 16
+              "value": 19
             },
             {
               "label": "Fansly Search",
@@ -5900,6 +5900,19 @@
             }
           ],
           "earnings": 48.88,
+          "unansweredMessages": 3
+        },
+        {
+          "date": "2026-12-08",
+          "arrivals": 1,
+          "paidSubscriptions": 0,
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 1
+            }
+          ],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
@@ -5911,7 +5924,7 @@
       "platform": "fansly",
       "username": "LovelyMila",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-07",
+      "dataThrough": "2026-12-08",
       "stale": true,
       "series": [
         {
@@ -8059,15 +8072,23 @@
         },
         {
           "date": "2026-12-07",
-          "arrivals": 3,
-          "paidSubscriptions": 0,
+          "arrivals": 4,
+          "paidSubscriptions": 1,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 3
+              "value": 4
             }
           ],
-          "earnings": 4.16,
+          "earnings": 12.16,
+          "unansweredMessages": 0
+        },
+        {
+          "date": "2026-12-08",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
@@ -8079,7 +8100,7 @@
       "platform": "fansly",
       "username": "asyabunny",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-07",
+      "dataThrough": "2026-12-08",
       "stale": true,
       "series": [
         {
@@ -9845,18 +9866,26 @@
         },
         {
           "date": "2026-12-07",
-          "arrivals": 5,
-          "paidSubscriptions": 0,
+          "arrivals": 6,
+          "paidSubscriptions": 1,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 4
+              "value": 5
             },
             {
               "label": "Фикфап",
               "value": 1
             }
           ],
+          "earnings": 42.56,
+          "unansweredMessages": 0
+        },
+        {
+          "date": "2026-12-08",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -12826,7 +12855,7 @@
       "platform": "fansly",
       "username": "realkatrinasten",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-07",
+      "dataThrough": "2026-12-08",
       "stale": true,
       "series": [
         {
@@ -14829,14 +14858,26 @@
         },
         {
           "date": "2026-12-07",
-          "arrivals": 6,
+          "arrivals": 9,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 6
+              "value": 8
+            },
+            {
+              "label": "Fansly Suggestions",
+              "value": 1
             }
           ],
+          "earnings": 0,
+          "unansweredMessages": 3
+        },
+        {
+          "date": "2026-12-08",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -14849,7 +14890,7 @@
       "platform": "fansly",
       "username": "LillieMelody",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-07",
+      "dataThrough": "2026-12-08",
       "stale": true,
       "series": [
         {
@@ -16360,6 +16401,19 @@
         },
         {
           "date": "2026-12-07",
+          "arrivals": 2,
+          "paidSubscriptions": 0,
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 2
+            }
+          ],
+          "earnings": 0,
+          "unansweredMessages": 14
+        },
+        {
+          "date": "2026-12-08",
           "arrivals": 0,
           "paidSubscriptions": 0,
           "arrivalSources": [],
@@ -16375,7 +16429,7 @@
       "platform": "fansly",
       "username": "its_kikidoll",
       "dataFrom": "2026-08-06",
-      "dataThrough": "2026-12-07",
+      "dataThrough": "2026-12-08",
       "stale": true,
       "series": [
         {
@@ -17733,14 +17787,22 @@
         },
         {
           "date": "2026-12-07",
-          "arrivals": 5,
+          "arrivals": 8,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 5
+              "value": 8
             }
           ],
+          "earnings": 0,
+          "unansweredMessages": 8
+        },
+        {
+          "date": "2026-12-08",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -27953,43 +28015,53 @@
       {
         "date": "2026-12-07",
         "modelName": "Ася @asyabunny",
-        "views": 3,
-        "totalClicks": 2,
-        "onlyFans": 0,
+        "views": 5,
+        "totalClicks": 3,
+        "onlyFans": 1,
         "fansly": 1,
         "other": 1,
-        "conversion": 66.7
+        "conversion": 60
       },
       {
         "date": "2026-12-07",
         "modelName": "Кейт @bamby_eyes_vip",
-        "views": 43,
-        "totalClicks": 17,
-        "onlyFans": 7,
+        "views": 56,
+        "totalClicks": 19,
+        "onlyFans": 9,
         "fansly": 6,
         "other": 4,
-        "conversion": 39.5
+        "conversion": 33.9
       },
       {
         "date": "2026-12-07",
         "modelName": "Юля @lilyuliaxo",
-        "views": 94,
-        "totalClicks": 17,
+        "views": 109,
+        "totalClicks": 18,
         "onlyFans": 8,
         "fansly": 4,
-        "other": 5,
-        "conversion": 18.1
+        "other": 6,
+        "conversion": 16.5
+      },
+      {
+        "date": "2026-12-08",
+        "modelName": "Юля @lilyuliaxo",
+        "views": 1,
+        "totalClicks": 0,
+        "onlyFans": 0,
+        "fansly": 0,
+        "other": 0,
+        "conversion": 0
       }
     ],
     "links": [
       {
         "label": "Хамстер",
         "modelName": "Юля @lilyuliaxo",
-        "views": 14486,
-        "totalClicks": 3469,
+        "views": 14496,
+        "totalClicks": 3470,
         "onlyFans": 1970,
         "fansly": 857,
-        "other": 642,
+        "other": 643,
         "conversion": 23.9
       },
       {
@@ -28005,9 +28077,9 @@
       {
         "label": "Фикфап",
         "modelName": "Юля @lilyuliaxo",
-        "views": 4390,
-        "totalClicks": 1430,
-        "onlyFans": 671,
+        "views": 4394,
+        "totalClicks": 1431,
+        "onlyFans": 672,
         "fansly": 504,
         "other": 255,
         "conversion": 32.6
@@ -28025,7 +28097,7 @@
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 5595,
+        "views": 5601,
         "totalClicks": 992,
         "onlyFans": 525,
         "fansly": 276,
@@ -28035,12 +28107,12 @@
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 2176,
-        "totalClicks": 909,
-        "onlyFans": 520,
+        "views": 2181,
+        "totalClicks": 910,
+        "onlyFans": 521,
         "fansly": 268,
         "other": 121,
-        "conversion": 41.8
+        "conversion": 41.7
       },
       {
         "label": "Иксфлоу",
@@ -28055,12 +28127,12 @@
       {
         "label": "Твиттер без обнаженки",
         "modelName": "Кейт @bamby_eyes_vip",
-        "views": 749,
+        "views": 751,
         "totalClicks": 640,
         "onlyFans": 131,
         "fansly": 443,
         "other": 66,
-        "conversion": 85.4
+        "conversion": 85.2
       },
       {
         "label": "Ероме",
@@ -28105,12 +28177,12 @@
       {
         "label": "Иксфлоу",
         "modelName": "Кейт @bamby_eyes_vip",
-        "views": 294,
+        "views": 296,
         "totalClicks": 201,
         "onlyFans": 15,
         "fansly": 13,
         "other": 173,
-        "conversion": 68.4
+        "conversion": 67.9
       },
       {
         "label": "Ваптап",
@@ -28135,12 +28207,12 @@
       {
         "label": "Твиттер",
         "modelName": "Ася @asyabunny",
-        "views": 138,
+        "views": 139,
         "totalClicks": 120,
         "onlyFans": 51,
         "fansly": 33,
         "other": 36,
-        "conversion": 87
+        "conversion": 86.3
       },
       {
         "label": "Инстаграм",
@@ -28235,12 +28307,12 @@
       {
         "label": "Иксфри",
         "modelName": "Ася @asyabunny",
-        "views": 47,
-        "totalClicks": 41,
-        "onlyFans": 18,
+        "views": 48,
+        "totalClicks": 42,
+        "onlyFans": 19,
         "fansly": 13,
         "other": 10,
-        "conversion": 87.2
+        "conversion": 87.5
       },
       {
         "label": "Фикфап",
