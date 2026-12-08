@@ -4,11 +4,11 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-07T23:06:21.545Z",
-  "dataGeneratedAt": "2026-12-07T19:30:01.887Z",
+  "publishedAt": "2026-12-08T00:06:35.867Z",
+  "dataGeneratedAt": "2026-12-08T00:05:06.422Z",
   "range": {
-    "from": "2025-12-03",
-    "to": "2026-12-07"
+    "from": "2025-12-04",
+    "to": "2026-12-08"
   },
   "privacy": {
     "earnings": true,
@@ -3611,12 +3611,12 @@
         },
         {
           "date": "2026-12-07",
-          "arrivals": 7,
+          "arrivals": 8,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Реддит Sined 1",
-              "value": 2
+              "value": 3
             },
             {
               "label": "GG - WML Software (twitter)",
