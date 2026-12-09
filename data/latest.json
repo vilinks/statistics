@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-09T02:14:25.305Z",
-  "dataGeneratedAt": "2026-12-09T02:13:50.514Z",
+  "publishedAt": "2026-12-09T03:15:26.039Z",
+  "dataGeneratedAt": "2026-12-09T02:24:00.339Z",
   "range": {
     "from": "2025-12-05",
     "to": "2026-12-09"
@@ -12956,7 +12956,7 @@
       "platform": "fansly",
       "username": "realkatrinasten",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-08",
+      "dataThrough": "2026-12-09",
       "stale": true,
       "series": [
         {
@@ -14985,6 +14985,14 @@
             }
           ],
           "earnings": 0,
+          "unansweredMessages": 1
+        },
+        {
+          "date": "2026-12-09",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
@@ -14996,7 +15004,7 @@
       "platform": "fansly",
       "username": "LillieMelody",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-08",
+      "dataThrough": "2026-12-09",
       "stale": true,
       "series": [
         {
@@ -16529,6 +16537,14 @@
             }
           ],
           "earnings": 0,
+          "unansweredMessages": 16
+        },
+        {
+          "date": "2026-12-09",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
@@ -16540,7 +16556,7 @@
       "platform": "fansly",
       "username": "its_kikidoll",
       "dataFrom": "2026-08-06",
-      "dataThrough": "2026-12-08",
+      "dataThrough": "2026-12-09",
       "stale": true,
       "series": [
         {
@@ -17911,12 +17927,25 @@
         },
         {
           "date": "2026-12-08",
-          "arrivals": 1,
+          "arrivals": 2,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 1
+              "value": 2
+            }
+          ],
+          "earnings": 0,
+          "unansweredMessages": 9
+        },
+        {
+          "date": "2026-12-09",
+          "arrivals": 2,
+          "paidSubscriptions": 0,
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 2
             }
           ],
           "earnings": 0,
@@ -28161,41 +28190,61 @@
       {
         "date": "2026-12-08",
         "modelName": "Ася @asyabunny",
-        "views": 6,
-        "totalClicks": 1,
-        "onlyFans": 1,
+        "views": 21,
+        "totalClicks": 7,
+        "onlyFans": 3,
         "fansly": 0,
-        "other": 0,
-        "conversion": 16.7
+        "other": 4,
+        "conversion": 33.3
       },
       {
         "date": "2026-12-08",
         "modelName": "Кейт @bamby_eyes_vip",
-        "views": 64,
-        "totalClicks": 35,
-        "onlyFans": 16,
-        "fansly": 14,
+        "views": 75,
+        "totalClicks": 41,
+        "onlyFans": 20,
+        "fansly": 16,
         "other": 5,
         "conversion": 54.7
       },
       {
         "date": "2026-12-08",
         "modelName": "Юля @lilyuliaxo",
-        "views": 75,
-        "totalClicks": 24,
-        "onlyFans": 12,
-        "fansly": 8,
-        "other": 4,
-        "conversion": 32
+        "views": 84,
+        "totalClicks": 29,
+        "onlyFans": 15,
+        "fansly": 9,
+        "other": 5,
+        "conversion": 34.5
+      },
+      {
+        "date": "2026-12-09",
+        "modelName": "Кейт @bamby_eyes_vip",
+        "views": 4,
+        "totalClicks": 2,
+        "onlyFans": 1,
+        "fansly": 0,
+        "other": 1,
+        "conversion": 50
+      },
+      {
+        "date": "2026-12-09",
+        "modelName": "Юля @lilyuliaxo",
+        "views": 6,
+        "totalClicks": 0,
+        "onlyFans": 0,
+        "fansly": 0,
+        "other": 0,
+        "conversion": 0
       }
     ],
     "links": [
       {
         "label": "Хамстер",
         "modelName": "Юля @lilyuliaxo",
-        "views": 14525,
-        "totalClicks": 3476,
-        "onlyFans": 1975,
+        "views": 14531,
+        "totalClicks": 3477,
+        "onlyFans": 1976,
         "fansly": 858,
         "other": 643,
         "conversion": 23.9
@@ -28233,27 +28282,27 @@
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 5636,
-        "totalClicks": 999,
-        "onlyFans": 526,
-        "fansly": 279,
-        "other": 194,
-        "conversion": 17.7
+        "views": 5645,
+        "totalClicks": 1003,
+        "onlyFans": 528,
+        "fansly": 280,
+        "other": 195,
+        "conversion": 17.8
       },
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 2197,
-        "totalClicks": 918,
-        "onlyFans": 526,
-        "fansly": 270,
+        "views": 2206,
+        "totalClicks": 923,
+        "onlyFans": 529,
+        "fansly": 272,
         "other": 122,
         "conversion": 41.8
       },
       {
         "label": "Иксфлоу",
         "modelName": "Юля @lilyuliaxo",
-        "views": 2270,
+        "views": 2271,
         "totalClicks": 767,
         "onlyFans": 341,
         "fansly": 276,
@@ -28313,12 +28362,12 @@
       {
         "label": "Иксфлоу",
         "modelName": "Кейт @bamby_eyes_vip",
-        "views": 301,
-        "totalClicks": 202,
+        "views": 303,
+        "totalClicks": 203,
         "onlyFans": 15,
         "fansly": 13,
-        "other": 174,
-        "conversion": 67.1
+        "other": 175,
+        "conversion": 67
       },
       {
         "label": "Ваптап",
@@ -28343,12 +28392,12 @@
       {
         "label": "Твиттер",
         "modelName": "Ася @asyabunny",
-        "views": 140,
-        "totalClicks": 120,
+        "views": 142,
+        "totalClicks": 121,
         "onlyFans": 51,
         "fansly": 33,
-        "other": 36,
-        "conversion": 85.7
+        "other": 37,
+        "conversion": 85.2
       },
       {
         "label": "Инстаграм",
@@ -28383,12 +28432,22 @@
       {
         "label": "Твиттер @Asya1Bunny",
         "modelName": "Ася @asyabunny",
-        "views": 77,
-        "totalClicks": 70,
+        "views": 87,
+        "totalClicks": 73,
         "onlyFans": 26,
         "fansly": 23,
-        "other": 21,
-        "conversion": 90.9
+        "other": 24,
+        "conversion": 83.9
+      },
+      {
+        "label": "Твиттер @Katy_bamby_yes",
+        "modelName": "Кейт @bamby_eyes_vip",
+        "views": 69,
+        "totalClicks": 61,
+        "onlyFans": 27,
+        "fansly": 16,
+        "other": 18,
+        "conversion": 88.4
       },
       {
         "label": "X1 @pretty_uma1",
@@ -28399,16 +28458,6 @@
         "fansly": 8,
         "other": 29,
         "conversion": 67.4
-      },
-      {
-        "label": "Твиттер @Katy_bamby_yes",
-        "modelName": "Кейт @bamby_eyes_vip",
-        "views": 67,
-        "totalClicks": 60,
-        "onlyFans": 26,
-        "fansly": 16,
-        "other": 18,
-        "conversion": 89.6
       },
       {
         "label": "Твиттер @KiiiraLunaa",
@@ -28433,22 +28482,22 @@
       {
         "label": "Твиттер @pretty_uma1",
         "modelName": "Ася @asyabunny",
-        "views": 60,
-        "totalClicks": 44,
-        "onlyFans": 31,
+        "views": 61,
+        "totalClicks": 45,
+        "onlyFans": 32,
         "fansly": 6,
         "other": 7,
-        "conversion": 73.3
+        "conversion": 73.8
       },
       {
         "label": "Иксфри",
         "modelName": "Ася @asyabunny",
-        "views": 52,
-        "totalClicks": 43,
-        "onlyFans": 20,
+        "views": 54,
+        "totalClicks": 44,
+        "onlyFans": 21,
         "fansly": 13,
         "other": 10,
-        "conversion": 82.7
+        "conversion": 81.5
       },
       {
         "label": "Реддит Sined 1",
@@ -28473,12 +28522,12 @@
       {
         "label": "Блюскай",
         "modelName": "Юля @lilyuliaxo",
-        "views": 35,
-        "totalClicks": 20,
-        "onlyFans": 10,
+        "views": 36,
+        "totalClicks": 21,
+        "onlyFans": 11,
         "fansly": 5,
         "other": 5,
-        "conversion": 57.1
+        "conversion": 58.3
       },
       {
         "label": "Блюскай",
