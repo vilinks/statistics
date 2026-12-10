@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-10T19:26:42.925Z",
-  "dataGeneratedAt": "2026-12-10T15:20:47.153Z",
+  "publishedAt": "2026-12-10T20:27:05.712Z",
+  "dataGeneratedAt": "2026-12-10T20:26:14.608Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-10"
@@ -3698,12 +3698,12 @@
         },
         {
           "date": "2026-12-10",
-          "arrivals": 3,
+          "arrivals": 4,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Реддит Sined 1",
-              "value": 3
+              "value": 4
             }
           ],
           "earnings": 15.73,
@@ -6013,12 +6013,12 @@
         },
         {
           "date": "2026-12-10",
-          "arrivals": 10,
+          "arrivals": 13,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 9
+              "value": 12
             },
             {
               "label": "Fansly Search",
@@ -8228,9 +8228,14 @@
         },
         {
           "date": "2026-12-10",
-          "arrivals": 0,
+          "arrivals": 1,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 1
+            }
+          ],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -10056,16 +10061,16 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 0
+          "unansweredMessages": 2
         },
         {
           "date": "2026-12-10",
-          "arrivals": 5,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 4
+              "value": 5
             },
             {
               "label": "Твиттер @Asya1Bunny",
@@ -13080,12 +13085,12 @@
         },
         {
           "date": "2026-12-10",
-          "arrivals": 1,
+          "arrivals": 3,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Твиттер @Asya1Bunny",
-              "value": 1
+              "value": 3
             }
           ],
           "earnings": 120,
@@ -15150,16 +15155,20 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 0
+          "unansweredMessages": 10
         },
         {
           "date": "2026-12-10",
-          "arrivals": 2,
+          "arrivals": 5,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 2
+              "value": 4
+            },
+            {
+              "label": "Тикпорн",
+              "value": 1
             }
           ],
           "earnings": 0,
@@ -18136,12 +18145,12 @@
         },
         {
           "date": "2026-12-10",
-          "arrivals": 6,
+          "arrivals": 8,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 5
+              "value": 7
             },
             {
               "label": "Fansly Search",
