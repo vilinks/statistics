@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-11T04:28:49.811Z",
-  "dataGeneratedAt": "2026-12-11T01:40:02.943Z",
+  "publishedAt": "2026-12-11T05:28:54.963Z",
+  "dataGeneratedAt": "2026-12-11T04:35:44.690Z",
   "range": {
     "from": "2025-12-07",
     "to": "2026-12-11"
@@ -3698,12 +3698,20 @@
         },
         {
           "date": "2026-12-10",
-          "arrivals": 4,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Реддит Sined 1",
               "value": 4
+            },
+            {
+              "label": "Тикпорн",
+              "value": 1
+            },
+            {
+              "label": "GG @averymayy 25.11.25",
+              "value": 1
             }
           ],
           "earnings": 15.73,
