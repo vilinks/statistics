@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-15T12:58:27.527Z",
-  "dataGeneratedAt": "2026-12-15T12:58:12.160Z",
+  "publishedAt": "2026-12-15T13:58:56.288Z",
+  "dataGeneratedAt": "2026-12-15T13:54:14.875Z",
   "range": {
     "from": "2025-12-11",
     "to": "2026-12-15"
@@ -3819,9 +3819,14 @@
         },
         {
           "date": "2026-12-15",
-          "arrivals": 0,
+          "arrivals": 1,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Перегон с Юли",
+              "value": 1
+            }
+          ],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -6210,12 +6215,12 @@
         },
         {
           "date": "2026-12-15",
-          "arrivals": 8,
+          "arrivals": 9,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 8
+              "value": 9
             }
           ],
           "earnings": 10.4,
@@ -8485,19 +8490,23 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 0
+          "unansweredMessages": 1
         },
         {
           "date": "2026-12-15",
-          "arrivals": 1,
+          "arrivals": 2,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
               "value": 1
+            },
+            {
+              "label": "Иксфлоу",
+              "value": 1
             }
           ],
-          "earnings": 26.48,
+          "earnings": 37.04,
           "unansweredMessages": null
         }
       ]
@@ -10395,12 +10404,12 @@
         },
         {
           "date": "2026-12-15",
-          "arrivals": 4,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 3
+              "value": 5
             },
             {
               "label": "Fansly Search",
