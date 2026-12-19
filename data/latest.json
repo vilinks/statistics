@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-19T20:24:54.964Z",
-  "dataGeneratedAt": "2026-12-19T16:21:24.612Z",
+  "publishedAt": "2026-12-19T21:25:00.171Z",
+  "dataGeneratedAt": "2026-12-19T21:24:11.114Z",
   "range": {
     "from": "2025-12-15",
     "to": "2026-12-19"
@@ -3931,7 +3931,7 @@
               "value": 1
             }
           ],
-          "earnings": 192,
+          "earnings": 242,
           "unansweredMessages": null
         }
       ]
@@ -6395,20 +6395,24 @@
         },
         {
           "date": "2026-12-19",
-          "arrivals": 12,
-          "paidSubscriptions": 0,
+          "arrivals": 16,
+          "paidSubscriptions": 3,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 11
+              "value": 14
             },
             {
               "label": "Иксфри",
               "value": 1
+            },
+            {
+              "label": "Перегон с Юли",
+              "value": 1
             }
           ],
-          "earnings": 4,
-          "unansweredMessages": null
+          "earnings": 26.4,
+          "unansweredMessages": 0
         }
       ]
     },
@@ -8746,12 +8750,12 @@
         },
         {
           "date": "2026-12-19",
-          "arrivals": 6,
+          "arrivals": 7,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 4
+              "value": 5
             },
             {
               "label": "Fansly Search",
@@ -8759,7 +8763,7 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": null
+          "unansweredMessages": 14
         }
       ]
     },
