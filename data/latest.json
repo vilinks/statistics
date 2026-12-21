@@ -4,11 +4,11 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-20T23:36:19.617Z",
+  "publishedAt": "2026-12-21T00:36:26.683Z",
   "dataGeneratedAt": "2026-12-20T23:27:35.207Z",
   "range": {
-    "from": "2025-12-16",
-    "to": "2026-12-20"
+    "from": "2025-12-17",
+    "to": "2026-12-21"
   },
   "privacy": {
     "earnings": true,
@@ -3984,7 +3984,7 @@
       "platform": "fansly",
       "username": "CutieBambyEyes",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-20",
+      "dataThrough": "2026-12-21",
       "stale": true,
       "series": [
         {
@@ -6467,6 +6467,14 @@
           ],
           "earnings": 2.4,
           "unansweredMessages": 1
+        },
+        {
+          "date": "2026-12-21",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
+          "unansweredMessages": null
         }
       ]
     },
@@ -6477,7 +6485,7 @@
       "platform": "fansly",
       "username": "LovelyMila",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-20",
+      "dataThrough": "2026-12-21",
       "stale": true,
       "series": [
         {
@@ -8831,6 +8839,14 @@
           ],
           "earnings": 0,
           "unansweredMessages": 12
+        },
+        {
+          "date": "2026-12-21",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
+          "unansweredMessages": null
         }
       ]
     },
@@ -8841,7 +8857,7 @@
       "platform": "fansly",
       "username": "asyabunny",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-20",
+      "dataThrough": "2026-12-21",
       "stale": true,
       "series": [
         {
@@ -10830,6 +10846,14 @@
           ],
           "earnings": 48,
           "unansweredMessages": 0
+        },
+        {
+          "date": "2026-12-21",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
+          "unansweredMessages": null
         }
       ]
     },
@@ -14045,7 +14069,7 @@
       "platform": "fansly",
       "username": "realkatrinasten",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-20",
+      "dataThrough": "2026-12-21",
       "stale": true,
       "series": [
         {
@@ -16270,6 +16294,14 @@
           ],
           "earnings": 0,
           "unansweredMessages": 17
+        },
+        {
+          "date": "2026-12-21",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
+          "unansweredMessages": null
         }
       ]
     },
@@ -16280,7 +16312,7 @@
       "platform": "fansly",
       "username": "LillieMelody",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-20",
+      "dataThrough": "2026-12-21",
       "stale": true,
       "series": [
         {
@@ -17935,6 +17967,14 @@
           ],
           "earnings": 0,
           "unansweredMessages": 1
+        },
+        {
+          "date": "2026-12-21",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
+          "unansweredMessages": null
         }
       ]
     },
@@ -17945,7 +17985,7 @@
       "platform": "fansly",
       "username": "its_kikidoll",
       "dataFrom": "2026-08-06",
-      "dataThrough": "2026-12-20",
+      "dataThrough": "2026-12-21",
       "stale": true,
       "series": [
         {
@@ -19485,6 +19525,14 @@
           ],
           "earnings": 0,
           "unansweredMessages": 8
+        },
+        {
+          "date": "2026-12-21",
+          "arrivals": 0,
+          "paidSubscriptions": 0,
+          "arrivalSources": [],
+          "earnings": 0,
+          "unansweredMessages": null
         }
       ]
     },
