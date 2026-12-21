@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-21T03:37:32.550Z",
-  "dataGeneratedAt": "2026-12-21T02:02:26.524Z",
+  "publishedAt": "2026-12-21T04:38:45.185Z",
+  "dataGeneratedAt": "2026-12-21T04:36:47.390Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-21"
@@ -3952,9 +3952,13 @@
         },
         {
           "date": "2026-12-20",
-          "arrivals": 4,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
+            {
+              "label": "Перегон с Юли",
+              "value": 1
+            },
             {
               "label": "Тикпорн",
               "value": 1
@@ -3969,6 +3973,10 @@
             },
             {
               "label": "GG - WML Software (twitter)",
+              "value": 1
+            },
+            {
+              "label": "X Safe | Kate | legacy 15 | 2026-10-15",
               "value": 1
             }
           ],
@@ -6470,9 +6478,14 @@
         },
         {
           "date": "2026-12-21",
-          "arrivals": 0,
+          "arrivals": 4,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 4
+            }
+          ],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -8838,7 +8851,7 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 12
+          "unansweredMessages": 14
         },
         {
           "date": "2026-12-21",
@@ -10832,12 +10845,12 @@
         },
         {
           "date": "2026-12-20",
-          "arrivals": 11,
+          "arrivals": 12,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 10
+              "value": 11
             },
             {
               "label": "Fansly Search",
@@ -10849,9 +10862,14 @@
         },
         {
           "date": "2026-12-21",
-          "arrivals": 0,
+          "arrivals": 4,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 4
+            }
+          ],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -16293,13 +16311,18 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 17
+          "unansweredMessages": 18
         },
         {
           "date": "2026-12-21",
-          "arrivals": 0,
+          "arrivals": 1,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Иксфлоу",
+              "value": 1
+            }
+          ],
           "earnings": 0,
           "unansweredMessages": null
         }
