@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-22T10:48:54.412Z",
-  "dataGeneratedAt": "2026-12-22T09:59:59.651Z",
+  "publishedAt": "2026-12-22T11:49:24.539Z",
+  "dataGeneratedAt": "2026-12-22T11:47:01.256Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-22"
@@ -4034,10 +4034,19 @@
         },
         {
           "date": "2026-12-22",
-          "arrivals": 0,
+          "arrivals": 2,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
-          "earnings": 0,
+          "arrivalSources": [
+            {
+              "label": "Pornhub | Kate | legacy 1 | 2026-10-15",
+              "value": 1
+            },
+            {
+              "label": "XXXFollow | Kate | 2026-10-15",
+              "value": 1
+            }
+          ],
+          "earnings": 91.2,
           "unansweredMessages": null
         }
       ]
@@ -6548,16 +6557,16 @@
             }
           ],
           "earnings": 42,
-          "unansweredMessages": 5
+          "unansweredMessages": 0
         },
         {
           "date": "2026-12-22",
-          "arrivals": 8,
+          "arrivals": 10,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 8
+              "value": 10
             }
           ],
           "earnings": 4,
@@ -8938,16 +8947,16 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 9
+          "unansweredMessages": 0
         },
         {
           "date": "2026-12-22",
-          "arrivals": 1,
+          "arrivals": 2,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 1
+              "value": 2
             }
           ],
           "earnings": 0,
