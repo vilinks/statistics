@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-22T21:51:03.253Z",
-  "dataGeneratedAt": "2026-12-22T20:42:44.266Z",
+  "publishedAt": "2026-12-22T22:51:27.328Z",
+  "dataGeneratedAt": "2026-12-22T22:50:15.933Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-22"
@@ -4034,19 +4034,23 @@
         },
         {
           "date": "2026-12-22",
-          "arrivals": 5,
+          "arrivals": 7,
           "paidSubscriptions": 0,
           "arrivalSources": [
+            {
+              "label": "Pornhub | Kate | legacy 1 | 2026-10-15",
+              "value": 2
+            },
             {
               "label": "Перегон с Юли",
               "value": 1
             },
             {
-              "label": "Pornhub | Kate | legacy 1 | 2026-10-15",
+              "label": "XXXFollow | Kate | 2026-10-15",
               "value": 1
             },
             {
-              "label": "XXXFollow | Kate | 2026-10-15",
+              "label": "X Safe | Kate | 2026-10-15",
               "value": 1
             },
             {
@@ -4058,7 +4062,7 @@
               "value": 1
             }
           ],
-          "earnings": 91.2,
+          "earnings": 108,
           "unansweredMessages": null
         }
       ]
@@ -6573,16 +6577,24 @@
         },
         {
           "date": "2026-12-22",
-          "arrivals": 14,
-          "paidSubscriptions": 0,
+          "arrivals": 18,
+          "paidSubscriptions": 1,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 14
+              "value": 16
+            },
+            {
+              "label": "Fansly Search",
+              "value": 1
+            },
+            {
+              "label": "Перегон с Юли",
+              "value": 1
             }
           ],
           "earnings": 4,
-          "unansweredMessages": null
+          "unansweredMessages": 2
         }
       ]
     },
@@ -8963,16 +8975,20 @@
         },
         {
           "date": "2026-12-22",
-          "arrivals": 4,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 4
+              "value": 5
+            },
+            {
+              "label": "Fansly Search",
+              "value": 1
             }
           ],
           "earnings": 0,
-          "unansweredMessages": null
+          "unansweredMessages": 8
         }
       ]
     },
@@ -10992,20 +11008,24 @@
         },
         {
           "date": "2026-12-22",
-          "arrivals": 7,
+          "arrivals": 12,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 6
+              "value": 10
             },
             {
               "label": "Фикфап",
               "value": 1
+            },
+            {
+              "label": "Твиттер @Asya1Bunny",
+              "value": 1
             }
           ],
           "earnings": 0,
-          "unansweredMessages": null
+          "unansweredMessages": 0
         }
       ]
     },
@@ -16525,7 +16545,7 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": null
+          "unansweredMessages": 21
         }
       ]
     },
@@ -18211,7 +18231,7 @@
           "paidSubscriptions": 0,
           "arrivalSources": [],
           "earnings": 0,
-          "unansweredMessages": null
+          "unansweredMessages": 1
         }
       ]
     },
@@ -19778,9 +19798,13 @@
         },
         {
           "date": "2026-12-22",
-          "arrivals": 2,
+          "arrivals": 4,
           "paidSubscriptions": 0,
           "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 2
+            },
             {
               "label": "Fansly Search",
               "value": 1
@@ -19791,7 +19815,7 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": null
+          "unansweredMessages": 13
         }
       ]
     },
@@ -30462,33 +30486,33 @@
       {
         "date": "2026-12-22",
         "modelName": "Кейт @bamby_eyes_vip",
-        "views": 33,
-        "totalClicks": 24,
-        "onlyFans": 12,
-        "fansly": 10,
-        "other": 2,
-        "conversion": 72.7
+        "views": 35,
+        "totalClicks": 28,
+        "onlyFans": 14,
+        "fansly": 11,
+        "other": 3,
+        "conversion": 80
       },
       {
         "date": "2026-12-22",
         "modelName": "Юля @lilyuliaxo",
-        "views": 80,
-        "totalClicks": 11,
-        "onlyFans": 5,
-        "fansly": 3,
-        "other": 3,
-        "conversion": 13.8
+        "views": 93,
+        "totalClicks": 15,
+        "onlyFans": 7,
+        "fansly": 4,
+        "other": 4,
+        "conversion": 16.1
       }
     ],
     "links": [
       {
         "label": "Хамстер",
         "modelName": "Юля @lilyuliaxo",
-        "views": 15141,
-        "totalClicks": 3558,
+        "views": 15145,
+        "totalClicks": 3559,
         "onlyFans": 2019,
         "fansly": 871,
-        "other": 668,
+        "other": 669,
         "conversion": 23.5
       },
       {
@@ -30524,22 +30548,22 @@
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 6402,
-        "totalClicks": 1137,
-        "onlyFans": 598,
-        "fansly": 314,
+        "views": 6411,
+        "totalClicks": 1140,
+        "onlyFans": 600,
+        "fansly": 315,
         "other": 225,
         "conversion": 17.8
       },
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 2451,
-        "totalClicks": 1018,
-        "onlyFans": 582,
-        "fansly": 298,
-        "other": 138,
-        "conversion": 41.5
+        "views": 2453,
+        "totalClicks": 1022,
+        "onlyFans": 584,
+        "fansly": 299,
+        "other": 139,
+        "conversion": 41.7
       },
       {
         "label": "Твиттер без обнаженки",
