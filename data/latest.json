@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-23T12:55:43.224Z",
-  "dataGeneratedAt": "2026-12-23T09:59:57.916Z",
+  "publishedAt": "2026-12-23T13:56:03.034Z",
+  "dataGeneratedAt": "2026-12-23T13:54:52.842Z",
   "range": {
     "from": "2025-12-19",
     "to": "2026-12-23"
@@ -4070,7 +4070,7 @@
           "arrivals": 0,
           "paidSubscriptions": 0,
           "arrivalSources": [],
-          "earnings": 25.6,
+          "earnings": 35.19,
           "unansweredMessages": null
         }
       ]
@@ -6602,16 +6602,16 @@
             }
           ],
           "earnings": 4,
-          "unansweredMessages": 2
+          "unansweredMessages": 0
         },
         {
           "date": "2026-12-23",
-          "arrivals": 4,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 4
+              "value": 6
             }
           ],
           "earnings": 103.2,
@@ -9021,7 +9021,7 @@
               "value": 1
             }
           ],
-          "earnings": 0,
+          "earnings": 36,
           "unansweredMessages": null
         }
       ]
@@ -11059,16 +11059,16 @@
             }
           ],
           "earnings": 21.28,
-          "unansweredMessages": 5
+          "unansweredMessages": 2
         },
         {
           "date": "2026-12-23",
-          "arrivals": 6,
+          "arrivals": 11,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 5
+              "value": 10
             },
             {
               "label": "Fansly Suggestions",
@@ -14330,7 +14330,7 @@
           "arrivals": 0,
           "paidSubscriptions": 0,
           "arrivalSources": [],
-          "earnings": 0,
+          "earnings": 48,
           "unansweredMessages": null
         }
       ]
@@ -16604,16 +16604,24 @@
             }
           ],
           "earnings": 0,
-          "unansweredMessages": 21
+          "unansweredMessages": 17
         },
         {
           "date": "2026-12-23",
-          "arrivals": 4,
+          "arrivals": 6,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
               "value": 3
+            },
+            {
+              "label": "Fansly Suggestions",
+              "value": 1
+            },
+            {
+              "label": "Fansly Search",
+              "value": 1
             },
             {
               "label": "Иксфлоу",
