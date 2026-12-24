@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-24T15:02:30.994Z",
-  "dataGeneratedAt": "2026-12-24T10:58:54.818Z",
+  "publishedAt": "2026-12-24T16:02:43.220Z",
+  "dataGeneratedAt": "2026-12-24T16:01:42.844Z",
   "range": {
     "from": "2025-12-20",
     "to": "2026-12-24"
@@ -4092,12 +4092,12 @@
         },
         {
           "date": "2026-12-24",
-          "arrivals": 3,
+          "arrivals": 5,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Перегон с Юли",
-              "value": 1
+              "value": 3
             },
             {
               "label": "GG - WML Software (twitter)",
@@ -4108,7 +4108,7 @@
               "value": 1
             }
           ],
-          "earnings": 0,
+          "earnings": 22.16,
           "unansweredMessages": null
         }
       ]
@@ -6657,23 +6657,23 @@
             }
           ],
           "earnings": 103.2,
-          "unansweredMessages": 1
+          "unansweredMessages": 2
         },
         {
           "date": "2026-12-24",
-          "arrivals": 4,
+          "arrivals": 5,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 3
+              "value": 4
             },
             {
               "label": "Fansly Search",
               "value": 1
             }
           ],
-          "earnings": 16,
+          "earnings": 36,
           "unansweredMessages": null
         }
       ]
@@ -9089,19 +9089,23 @@
             }
           ],
           "earnings": 132.16,
-          "unansweredMessages": 0
+          "unansweredMessages": 4
         },
         {
           "date": "2026-12-24",
-          "arrivals": 1,
+          "arrivals": 2,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
               "value": 1
+            },
+            {
+              "label": "Иксфлоу",
+              "value": 1
             }
           ],
-          "earnings": 0,
+          "earnings": 32,
           "unansweredMessages": null
         }
       ]
