@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-26T04:11:49.599Z",
-  "dataGeneratedAt": "2026-12-26T04:11:07.854Z",
+  "publishedAt": "2026-12-26T05:11:54.030Z",
+  "dataGeneratedAt": "2026-12-26T04:18:15.449Z",
   "range": {
     "from": "2025-12-22",
     "to": "2026-12-26"
@@ -11277,23 +11277,32 @@
         },
         {
           "date": "2026-12-25",
-          "arrivals": 3,
+          "arrivals": 7,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 3
+              "value": 6
+            },
+            {
+              "label": "Fansly Suggestions",
+              "value": 1
             }
           ],
-          "earnings": 16,
-          "unansweredMessages": 0
+          "earnings": 48,
+          "unansweredMessages": 2
         },
         {
           "date": "2026-12-26",
-          "arrivals": 0,
+          "arrivals": 5,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
-          "earnings": 0,
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 5
+            }
+          ],
+          "earnings": 40,
           "unansweredMessages": null
         }
       ]
@@ -14579,7 +14588,7 @@
         },
         {
           "date": "2026-12-25",
-          "arrivals": 2,
+          "arrivals": 3,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
@@ -14589,9 +14598,13 @@
             {
               "label": "реддит закупка",
               "value": 1
+            },
+            {
+              "label": "Твиттер @Asya1Bunny",
+              "value": 1
             }
           ],
-          "earnings": 191.2,
+          "earnings": 215.2,
           "unansweredMessages": null
         }
       ]
@@ -18612,9 +18625,14 @@
         },
         {
           "date": "2026-12-26",
-          "arrivals": 0,
+          "arrivals": 1,
           "paidSubscriptions": 0,
-          "arrivalSources": [],
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 1
+            }
+          ],
           "earnings": 0,
           "unansweredMessages": null
         }
@@ -30998,12 +31016,12 @@
       {
         "date": "2026-12-25",
         "modelName": "Ася @asyabunny",
-        "views": 8,
-        "totalClicks": 5,
-        "onlyFans": 5,
+        "views": 12,
+        "totalClicks": 9,
+        "onlyFans": 8,
         "fansly": 0,
-        "other": 0,
-        "conversion": 62.5
+        "other": 1,
+        "conversion": 75
       },
       {
         "date": "2026-12-25",
@@ -31018,22 +31036,52 @@
       {
         "date": "2026-12-25",
         "modelName": "Юля @lilyuliaxo",
-        "views": 99,
-        "totalClicks": 11,
+        "views": 103,
+        "totalClicks": 13,
         "onlyFans": 6,
-        "fansly": 1,
+        "fansly": 3,
         "other": 4,
-        "conversion": 11.1
+        "conversion": 12.6
+      },
+      {
+        "date": "2026-12-26",
+        "modelName": "Ася @asyabunny",
+        "views": 4,
+        "totalClicks": 6,
+        "onlyFans": 3,
+        "fansly": 1,
+        "other": 2,
+        "conversion": 150
+      },
+      {
+        "date": "2026-12-26",
+        "modelName": "Кейт @bamby_eyes_vip",
+        "views": 12,
+        "totalClicks": 7,
+        "onlyFans": 5,
+        "fansly": 2,
+        "other": 0,
+        "conversion": 58.3
+      },
+      {
+        "date": "2026-12-26",
+        "modelName": "Юля @lilyuliaxo",
+        "views": 14,
+        "totalClicks": 3,
+        "onlyFans": 2,
+        "fansly": 1,
+        "other": 0,
+        "conversion": 21.4
       }
     ],
     "links": [
       {
         "label": "Хамстер",
         "modelName": "Юля @lilyuliaxo",
-        "views": 15286,
-        "totalClicks": 3580,
+        "views": 15293,
+        "totalClicks": 3582,
         "onlyFans": 2027,
-        "fansly": 875,
+        "fansly": 877,
         "other": 678,
         "conversion": 23.4
       },
@@ -31070,30 +31118,30 @@
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 6564,
-        "totalClicks": 1158,
-        "onlyFans": 612,
-        "fansly": 319,
+        "views": 6575,
+        "totalClicks": 1161,
+        "onlyFans": 614,
+        "fansly": 320,
         "other": 227,
-        "conversion": 17.6
+        "conversion": 17.7
       },
       {
         "label": "Порнхаб",
         "modelName": "Юля @lilyuliaxo",
-        "views": 2526,
-        "totalClicks": 1041,
-        "onlyFans": 596,
-        "fansly": 303,
+        "views": 2534,
+        "totalClicks": 1044,
+        "onlyFans": 598,
+        "fansly": 304,
         "other": 142,
         "conversion": 41.2
       },
       {
         "label": "Твиттер без обнаженки",
         "modelName": "Кейт @bamby_eyes_vip",
-        "views": 1010,
-        "totalClicks": 846,
-        "onlyFans": 171,
-        "fansly": 575,
+        "views": 1014,
+        "totalClicks": 850,
+        "onlyFans": 174,
+        "fansly": 576,
         "other": 100,
         "conversion": 83.8
       },
@@ -31140,12 +31188,12 @@
       {
         "label": "Твиттер @Asya1Bunny",
         "modelName": "Ася @asyabunny",
-        "views": 329,
-        "totalClicks": 290,
-        "onlyFans": 160,
-        "fansly": 74,
-        "other": 56,
-        "conversion": 88.1
+        "views": 336,
+        "totalClicks": 298,
+        "onlyFans": 166,
+        "fansly": 75,
+        "other": 57,
+        "conversion": 88.7
       },
       {
         "label": "Твиттер",
@@ -31180,12 +31228,12 @@
       {
         "label": "Твиттер",
         "modelName": "Ася @asyabunny",
-        "views": 197,
-        "totalClicks": 173,
+        "views": 198,
+        "totalClicks": 175,
         "onlyFans": 77,
         "fansly": 39,
-        "other": 57,
-        "conversion": 87.8
+        "other": 59,
+        "conversion": 88.4
       },
       {
         "label": "Кьюаркод",
