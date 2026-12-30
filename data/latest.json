@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-30T00:29:08.381Z",
-  "dataGeneratedAt": "2026-12-29T20:26:22.106Z",
+  "publishedAt": "2026-12-30T01:29:16.142Z",
+  "dataGeneratedAt": "2026-12-30T01:28:06.068Z",
   "range": {
     "from": "2025-12-26",
     "to": "2026-12-30"
@@ -4249,12 +4249,16 @@
         },
         {
           "date": "2026-12-29",
-          "arrivals": 3,
+          "arrivals": 5,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
               "label": "Перегон с Юли",
-              "value": 3
+              "value": 4
+            },
+            {
+              "label": "X Safe | Kate | 2026-10-15",
+              "value": 1
             }
           ],
           "earnings": 0,
@@ -4269,7 +4273,7 @@
       "platform": "fansly",
       "username": "CutieBambyEyes",
       "dataFrom": "2026-07-28",
-      "dataThrough": "2026-12-29",
+      "dataThrough": "2026-12-30",
       "stale": true,
       "series": [
         {
@@ -6915,12 +6919,12 @@
         },
         {
           "date": "2026-12-29",
-          "arrivals": 13,
-          "paidSubscriptions": 0,
+          "arrivals": 18,
+          "paidSubscriptions": 1,
           "arrivalSources": [
             {
               "label": "Fansly FYP",
-              "value": 11
+              "value": 16
             },
             {
               "label": "Fansly Search",
@@ -6932,6 +6936,23 @@
             }
           ],
           "earnings": 10.31,
+          "unansweredMessages": 0
+        },
+        {
+          "date": "2026-12-30",
+          "arrivals": 2,
+          "paidSubscriptions": 0,
+          "arrivalSources": [
+            {
+              "label": "Fansly FYP",
+              "value": 1
+            },
+            {
+              "label": "Органика твиттер без обнаженки",
+              "value": 1
+            }
+          ],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
