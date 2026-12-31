@@ -4,8 +4,8 @@
     "title": "James Statistics",
     "agencyName": "Virgin 67 (six seven) Agency"
   },
-  "publishedAt": "2026-12-31T07:36:42.675Z",
-  "dataGeneratedAt": "2026-12-31T03:35:04.188Z",
+  "publishedAt": "2026-12-31T08:36:48.768Z",
+  "dataGeneratedAt": "2026-12-31T08:35:17.208Z",
   "range": {
     "from": "2025-12-27",
     "to": "2026-12-31"
@@ -22,7 +22,7 @@
       "platform": "onlyfans",
       "username": "bamby_eyes_vip",
       "dataFrom": "2026-05-01",
-      "dataThrough": "2026-12-30",
+      "dataThrough": "2026-12-31",
       "stale": true,
       "series": [
         {
@@ -4274,7 +4274,7 @@
         },
         {
           "date": "2026-12-30",
-          "arrivals": 10,
+          "arrivals": 12,
           "paidSubscriptions": 0,
           "arrivalSources": [
             {
@@ -4292,9 +4292,34 @@
             {
               "label": "GG - WML Software (twitter)",
               "value": 1
+            },
+            {
+              "label": "GG SFS",
+              "value": 1
+            },
+            {
+              "label": "SEO 01.10.25",
+              "value": 1
             }
           ],
           "earnings": 329.6,
+          "unansweredMessages": null
+        },
+        {
+          "date": "2026-12-31",
+          "arrivals": 2,
+          "paidSubscriptions": 0,
+          "arrivalSources": [
+            {
+              "label": "instagram 24.04.25",
+              "value": 1
+            },
+            {
+              "label": "GG - WML Software (twitter)",
+              "value": 1
+            }
+          ],
+          "earnings": 0,
           "unansweredMessages": null
         }
       ]
